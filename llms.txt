@@ -1,7 +1,9 @@
-# KArsip – Kode Klasifikasi Arsip Pemerintah Daerah
+# KodeArsip – Kode Klasifikasi Arsip Pemerintah Daerah
 
 > Aplikasi web gratis untuk pencarian cepat kode klasifikasi arsip pemerintah daerah bagi arsiparis, pengelola arsip, dan ASN (PNS/PPPK).
 
 ## Halaman Utama
-- [Beranda KArsip](https://karsip.pages.dev/): Pencarian kode klasifikasi arsip.
-- [Tentang KArsip](https://karsip.pages.dev/tentang): Informasi tentang aplikasi KArsip.
+- [Beranda KodeArsip](https://kodearsip.com/): Pencarian kode klasifikasi arsip.
+- [Tentang KodeArsip](https://kodearsip.com/tentang): Informasi tentang aplikasi KodeArsip.
+- [Kontak KodeArsip](https://kodearsip.com/kontak): Kontak dan masukan untuk pengelola KodeArsip.
+- [Sitemap](https://kodearsip.com/sitemap.xml): Daftar URL halaman utama.
