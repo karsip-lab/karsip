@@ -30,7 +30,7 @@ KODE_KLASIFIKASI,URAIAN,KEYWORD,JRA,SKKAAD
 000.1.10,Ketertiban dan Keamanan,,,"Biasa, Terbuka"
 000.1.10.1,"Pengamanan, Penjagaan, dan Pengawalan terhadap Pejabat, Kantor dan Rumah Dinas",,1 Tahun; 1 Tahun; Musnah,"Biasa, Terbuka"
 000.1.10.2,Laporan Ketertiban dan Keamanan,,1 Tahun; 1 Tahun; Musnah,"Biasa, Terbuka"
-000.1.11,Administrasi Pengelolaan Parkir,"permintaan,penyampaian,kartu,karcis,parkir",1 Tahun; 1 Tahun; Musnah,"Biasa, Terbuka"
+000.1.11,Administrasi Pengelolaan Parkir,"permintaan,penyampaian,kartu,karcis,tagihan",1 Tahun; 1 Tahun; Musnah,"Biasa, Terbuka"
 000.1.12,"Administrasi Pakaian Dinas Pegawai, Satpam, Petugas Kebersihan dan Pegawai lainnya",,1 Tahun; 1 Tahun; Musnah,"Biasa, Terbuka"
 000.2,PERLENGKAPAN,,,"Biasa, Terbuka"
 000.2.1,Inventarisasi dan Penyimpanan,,,"Biasa, Terbuka"
@@ -860,7 +860,7 @@ KODE_KLASIFIKASI,URAIAN,KEYWORD,JRA,SKKAAD
 400.8.2,Fasilitasi,,,
 400.8.2.1,Data Forum Komunikasi Umat Beragama (FKUB) Prov/Kab/Kota,,,
 400.8.2.2,Pelaksanaan Kerukunan Umat Beragama dan Kepercayaan,,,
-400.8.2.3,Pelestarian Nilai-Nilai Keagamaan dan Kepercayan,"isra', isra, miraj, mi'raj, natal,galungan,waisak,mtq,maulid nabi, idul fitri, idul adha, ceramah, nuzulul quran, shalat berjamaah,calon jemaah haji,tabligh, tablig, akbar,Musabaqah Tilawatil Qur'an ",2 Tahun; 3 Tahun; Musnah,
+400.8.2.3,Pelestarian Nilai-Nilai Keagamaan dan Kepercayan,"isra', isra, miraj, mi'raj, natal,galungan,waisak,mtqh,maulid nabi, idul fitri, idul adha, ceramah, nuzulul quran, shalat berjamaah,calon jemaah haji,tabligh, tablig, akbar,Musabaqah Tilawatil Qur'an dan hadits,hadis,mtq,zakat,infak,infaq,sodaqoh,sedekah",2 Tahun; 3 Tahun; Musnah,
 400.8.2.4,Kasus Keagamaan,,,
 400.8.2.5,Kasus Aliran Keagamaan,,,
 400.8.3,Pembinaan Kepercayaan Kepada Tuhan YME,,,
@@ -1741,7 +1741,7 @@ KODE_KLASIFIKASI,URAIAN,KEYWORD,JRA,SKKAAD
 500.9.15.2,Pengkajian dan Penerapan Inovasi Teknologi Industri,,,
 500.9.15.3,Pengembangan Hak Kekayaan Intelektual,,,
 500.9.16,Monitoring dan Evaluasi Kompetensi Industri,,,
-500.1,ENERGI DAN SUMBER DAYA MINERAL,,,
+500.10,ENERGI DAN SUMBER DAYA MINERAL,,,
 500.10.1,Kebijakan di bidang Energi dan Sumber Daya Mineral yang dilakukan oleh Pemerintah Daerah,,,
 500.10.2,Rekomendasi Kegeologian,,,
 500.10.2.1,"Mitigasi Gunung Api, Gempa Bumi, Tsunami, dan Gerakan Tanah",,,
